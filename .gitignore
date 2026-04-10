@@ -1,0 +1,16 @@
+# Superpowers brainstorm sessions
+.superpowers/
+
+# Go
+/bossmode
+/bossmode.exe
+/dist/
+/vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
